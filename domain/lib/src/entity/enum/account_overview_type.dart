@@ -1,0 +1,1 @@
+enum AccountOverviewType { normal, bottomsheet }

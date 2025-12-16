@@ -1,0 +1,45 @@
+name: shared
+description: A new Flutter package project.
+version: 0.0.1
+publish_to: none
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+  flutter: ">=1.17.0"
+
+dependency_overrides:
+  analyzer: 6.5.2
+
+dependencies:
+  android_id: ^0.4.0
+  async: 2.11.0
+  dartx: 1.2.0
+  decimal: ^3.0.2
+  device_info_plus: ^10.1.1
+  flutter:
+    sdk: flutter
+  flutter_cache_manager: ^3.4.0
+  flutter_udid: 3.0.0
+  injectable: ^2.4.4
+  intl: 0.19.0
+  mime: 1.0.5
+  package_info_plus: ^8.0.1
+  path_provider: ^2.1.4
+  rxdart: 0.27.7
+  timezone: ^0.9.4
+  url_launcher: ^6.3.0
+  resources:
+    path: ../resources
+  share_plus: ^10.0.0
+
+
+dev_dependencies:
+  build_runner: ^2.4.11
+  custom_lint: ^0.6.2
+  flutter_lints: ^4.0.0
+  freezed: 2.3.5
+  freezed_annotation: ^2.4.4
+  injectable_generator: ^2.6.2
+  logging: 1.2.0
+  nals_lints:
+    path: ../nals_lints

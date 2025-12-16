@@ -1,0 +1,5 @@
+#include "Generated.xcconfig"
+FLUTTER_BUILD_NAME=1.0.1
+FLUTTER_BUILD_NUMBER=1
+PRODUCT_BUNDLE_IDENTIFIER=com.x3rwy.movie.uat
+APP_DISPLAY_NAME=Movie UAT

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>icons</title>
+  </head>
+  <script>
+    let sources =['../../app/assets/images/ic-radio-active.svg', '../../app/assets/images/ic-radio-disable.svg', '../../app/assets/images/ic-radio.svg', '../../app/assets/images/ic_account_tab.svg', '../../app/assets/images/ic_account_tab_disable.svg', '../../app/assets/images/ic_arrow_down.svg', '../../app/assets/images/ic_arrow_left.svg', '../../app/assets/images/ic_card_tab.svg', '../../app/assets/images/ic_card_tab_disable.svg', '../../app/assets/images/ic_caret_double_left.svg', '../../app/assets/images/ic_caret_left.svg', '../../app/assets/images/ic_check_circle.svg', '../../app/assets/images/ic_close.svg', '../../app/assets/images/ic_close_bottom_sheet.svg', '../../app/assets/images/ic_colon.svg', '../../app/assets/images/ic_danger.svg', '../../app/assets/images/ic_files.svg', '../../app/assets/images/ic_fittering_reddot.svg', '../../app/assets/images/ic_home_tab.svg', '../../app/assets/images/ic_home_tab_disable.svg', '../../app/assets/images/ic_magnifying_glass.svg', '../../app/assets/images/ic_products_tab.svg', '../../app/assets/images/ic_products_tab_disable.svg', '../../app/assets/images/ic_scan_qr.svg', '../../app/assets/images/ic_search_magnifying_glass.svg', '../../app/assets/images/ic_sliders_horizontal.svg', '../../app/assets/images/ic_star_blue.svg', '../../app/assets/images/ic_transfer.svg'];
+ </script>
+  <script>
+    const items = sources.map((v) => {
+      return `<div
+                  class="item"
+                  data-name="${v.split('/')?.[v.split('/').length -1]}"
+                  style="
+                    display: flex;
+                    flex-direction: column;
+                    gap: 4px;
+                    align-items: center;
+                    padding: 8px;
+                    border-radius: 4px;
+                    background: #eee;
+                    cursor: pointer;
+                  "
+              >
+                <img style="width: 32px; text-align: center" src="./${v}" />
+                <p style="padding: 0; margin: 0; white-space: nowrap">${v.split('/')?.[v.split('/').length -1]}</p>
+             </div>`;
+    });
+    // render
+    document.addEventListener('DOMContentLoaded', () => {
+      document.getElementById('container').innerHTML = items.join('');
+      document.getElementById('container').onclick = (e) => {
+        if(e.target.classList.contains("item")){
+         const name = e.target.dataset.name;
+         navigator.clipboard.writeText(name);
+        }
+      };
+    });
+  </script>
+  <body>
+    <div
+      id="container"
+      style="
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        grid-row-gap: 10px;
+        font-family: sans-serif;
+        grid-column-gap: 10px;
+      "
+    ></div>
+  </body>
+</html>
